@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHound — Black Friday Deal Finder 2026</title>
+<meta name="description" content="DealHound sniffs out real Black Friday 2026 deals: 34 checked prices at Amazon, Best Buy, Walmart and Nordstrom Rack, each with its store link, usual price and an honest verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true">&#128054;</span>
+      <span class="brand-name">DealHound</span>
+      <span class="brand-tag">Black Friday 2026</span>
+    </a>
+    <nav class="topnav" aria-label="Sections">
+      <a href="#/" data-nav="all">All deals</a>
+      <a href="#/true" data-nav="true">True Deals</a>
+      <a href="#/under50" data-nav="under50">Under $50</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="app">
+  <section class="hero">
+    <h1>Real Black Friday deals, sniffed out and checked.</h1>
+    <p class="hero-sub">Every price on this page was read from a deals source that names the store, on <strong>27 Nov 2026</strong>. Each deal carries its store link, its usual price, when it was checked, and an honest verdict: is it really a deal?</p>
+    <div class="stats" id="stats" aria-label="Board totals"></div>
+  </section>
+
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="search-box">
+      <span class="visually-hidden">Search deals</span>
+      <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <label class="ctl">Category
+      <select id="category"><option value="">All categories</option></select>
+    </label>
+    <label class="ctl">Store
+      <select id="store"><option value="">All stores</option></select>
+    </label>
+    <label class="ctl">Min. discount
+      <select id="discount">
+        <option value="0">Any discount</option>
+        <option value="25">25% off or more</option>
+        <option value="40">40% off or more</option>
+        <option value="50">50% off or more</option>
+      </select>
+    </label>
+    <label class="ctl">Sort by
+      <select id="sort">
+        <option value="discount">Biggest discount %</option>
+        <option value="savings">Most money saved</option>
+        <option value="price-asc">Lowest price</option>
+        <option value="price-desc">Highest price</option>
+      </select>
+    </label>
+  </section>
+
+  <p class="result-line" id="result-line" role="status"></p>
+  <section class="grid" id="grid" aria-label="Deals"></section>
+  <p class="empty" id="empty" hidden>No deals match that search. Try a different word, or clear a filter.</p>
+
+  <section class="detail" id="detail" hidden></section>
+</main>
+
+<footer class="wrap foot">
+  <p><strong>How this board works.</strong> Prices were checked on 27 Nov 2026, 14:07 WIB (07:07 UTC), from the deals source named on each card. Prices move during Black Friday — always confirm the price at checkout. "True Deal" means a lowest price on record or 50%+ off a real list price; "Strong Price" is a deep cut that is not a record low; "Routine Sale" is a modest cut that repeats often.</p>
+  <p>DealHound is an independent deal finder. It is not affiliated with Amazon, Best Buy, Walmart or Nordstrom Rack, and store names are used only to say where each deal is sold.</p>
+</footer>
+</body>
+</html>
